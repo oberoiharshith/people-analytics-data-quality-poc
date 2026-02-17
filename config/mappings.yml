@@ -1,0 +1,4 @@
+# Example customer-specific normalization rules
+department_map:
+  Eng: Engineering
+  ENG: Engineering
